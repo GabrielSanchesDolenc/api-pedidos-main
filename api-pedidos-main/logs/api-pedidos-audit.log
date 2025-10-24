@@ -1,0 +1,12 @@
+2025-10-24 19:43:27.723 [http-nio-8080-exec-2] INFO  AUDIT - CRUD_OPERATION_START - Class: PedidoService, Method: criarPedido, Args: [PedidoRequestDTO(nomeCliente=João Silva Leao, descricao=Pedido de produtos eletrônicos sei la da coreia, valor=1199.99)], RequestId: 06c28381
+2025-10-24 19:43:27.832 [http-nio-8080-exec-2] INFO  AUDIT - CRUD_OPERATION_SUCCESS - Class: PedidoService, Method: criarPedido, RequestId: 06c28381
+2025-10-24 19:44:48.811 [http-nio-8080-exec-5] INFO  AUDIT - CRUD_OPERATION_START - Class: PedidoService, Method: listarTodosPedidos, Args: [], RequestId: 400ea319
+2025-10-24 19:44:48.950 [http-nio-8080-exec-5] INFO  AUDIT - CRUD_OPERATION_SUCCESS - Class: PedidoService, Method: listarTodosPedidos, RequestId: 400ea319
+2025-10-24 20:36:57.742 [http-nio-8080-exec-1] INFO  AUDIT - CRUD_OPERATION_START - Class: PedidoService, Method: criarPedido, Args: [PedidoRequestDTO(nomeCliente=João Silva Leao, descricao=Pedido de produtos eletrônicos sei la da coreia, valor=1199.99)], RequestId: 1cafad75
+2025-10-24 20:36:58.069 [http-nio-8080-exec-1] INFO  AUDIT - CRUD_OPERATION_SUCCESS - Class: PedidoService, Method: criarPedido, RequestId: 1cafad75
+2025-10-24 20:37:47.578 [http-nio-8080-exec-3] INFO  AUDIT - CRUD_OPERATION_START - Class: PedidoService, Method: listarTodosPedidos, Args: [], RequestId: 2df9a858
+2025-10-24 20:37:47.917 [http-nio-8080-exec-3] INFO  AUDIT - CRUD_OPERATION_SUCCESS - Class: PedidoService, Method: listarTodosPedidos, RequestId: 2df9a858
+2025-10-24 20:41:59.957 [http-nio-8080-exec-6] ERROR AUDIT - INTERNAL_SERVER_ERROR - URI: /api/fila/status, RequestId: null, Type: NoResourceFoundException, Message: No static resource api/fila/status.
+2025-10-24 20:46:59.446 [http-nio-8080-exec-4] INFO  AUDIT - CRUD_OPERATION_START - Class: PedidoService, Method: criarPedido, Args: [PedidoRequestDTO(nomeCliente=João Silva Leao, descricao=Pedido de produtos eletrônicos sei la da coreia, valor=1199.99)], RequestId: b4118011
+2025-10-24 20:47:00.133 [http-nio-8080-exec-4] INFO  AUDIT - CRUD_OPERATION_SUCCESS - Class: PedidoService, Method: criarPedido, RequestId: b4118011
+2025-10-24 20:47:14.573 [http-nio-8080-exec-6] INFO  AUDIT - CRUD_OPERATION_START - Class: PedidoService, Method: criarPedido, Args: [PedidoRequestDTO(nomeCliente=João Silva Leao, descricao=Pedido de produtos eletrônicos sei la da coreia, valor=1199.99)], RequestId: fb2a85e7

@@ -1,0 +1,1 @@
+2025-10-22 14:24:44.924 [http-nio-8080-exec-2] INFO  PERFORMANCE - ENDPOINT_PERFORMANCE - Class: PedidoController, Method: listarPedidos, ExecutionTime: 207ms, RequestId: 1f182935

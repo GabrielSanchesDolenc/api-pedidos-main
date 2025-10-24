@@ -1,0 +1,3 @@
+2025-10-22 14:21:49.118 [http-nio-8080-exec-1] WARN  AUDIT - MALFORMED_JSON - URI: /api/pedidos, RequestId: null, Error: JSON parse error: Unexpected character ('n' (code 110)): was expecting double-quote to start field name
+2025-10-22 14:24:44.827 [http-nio-8080-exec-2] INFO  AUDIT - CRUD_OPERATION_START - Class: PedidoService, Method: listarTodosPedidos, Args: [], RequestId: 1f182935
+2025-10-22 14:24:44.922 [http-nio-8080-exec-2] INFO  AUDIT - CRUD_OPERATION_SUCCESS - Class: PedidoService, Method: listarTodosPedidos, RequestId: 1f182935

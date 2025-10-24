@@ -1,0 +1,7 @@
+2025-10-24 19:43:27.843 [http-nio-8080-exec-2] INFO  PERFORMANCE - ENDPOINT_PERFORMANCE - Class: PedidoController, Method: criarPedido, ExecutionTime: 144ms, RequestId: 06c28381
+2025-10-24 19:44:48.952 [http-nio-8080-exec-5] INFO  PERFORMANCE - ENDPOINT_PERFORMANCE - Class: PedidoController, Method: listarPedidos, ExecutionTime: 143ms, RequestId: 400ea319
+2025-10-24 20:36:58.123 [http-nio-8080-exec-1] INFO  PERFORMANCE - ENDPOINT_PERFORMANCE - Class: PedidoController, Method: criarPedido, ExecutionTime: 479ms, RequestId: 1cafad75
+2025-10-24 20:37:47.922 [http-nio-8080-exec-3] INFO  PERFORMANCE - ENDPOINT_PERFORMANCE - Class: PedidoController, Method: listarPedidos, ExecutionTime: 351ms, RequestId: 2df9a858
+2025-10-24 20:43:13.587 [http-nio-8080-exec-7] INFO  PERFORMANCE - ENDPOINT_PERFORMANCE - Class: PedidoController, Method: obterStatusDaFila, ExecutionTime: 10ms, RequestId: 9c5791dd
+2025-10-24 20:46:07.019 [http-nio-8080-exec-2] INFO  PERFORMANCE - ENDPOINT_PERFORMANCE - Class: PedidoController, Method: obterStatusFila, ExecutionTime: 37851ms, RequestId: d1a3b3ab
+2025-10-24 20:47:00.174 [http-nio-8080-exec-4] INFO  PERFORMANCE - ENDPOINT_PERFORMANCE - Class: PedidoController, Method: criarPedido, ExecutionTime: 29844ms, RequestId: b4118011
